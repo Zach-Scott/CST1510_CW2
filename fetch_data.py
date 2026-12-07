@@ -16,8 +16,8 @@ PARAMS = {"per_page": 100}
 RECORDS_KEY = None                # the key that holds the list of records (None if the reply is already a list)
 
 RENAME = {}                       # ugly column name -> short column name
-KEEP = []                         # the columns you want, e.g. ["country", "continent", "cases"]
-MUST_HAVE = []                    # drop any row that is empty in these columns
+KEEP = ["name", "language", "stargazers_count", "forks_count", "open_issues_count", "size", "created_at"]                         # the columns you want, e.g. ["country", "continent", "cases"]
+MUST_HAVE = ["language"]                    # drop any row that is empty in these columns
 
 RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
 
